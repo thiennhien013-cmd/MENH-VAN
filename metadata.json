@@ -1,0 +1,6 @@
+{
+  "name": "HUYỀN CHƯỞNG – 玄掌",
+  "description": "Một Chưởng Khai Huyền Cơ — Nền tảng AI kết hợp công nghệ nhận diện hình ảnh và tinh hoa nhân tướng học phương Đông khám phá bản đồ chỉ tay cá nhân.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

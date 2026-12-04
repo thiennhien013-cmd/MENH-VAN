@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-obsidian: #070B0E;
+    --bg-midnight: #0C1317;
+    --surface-card: #10191E;
+    --surface-elevated: #152128;
+    --gold-antique: #C9A86A;
+    --gold-bright: #E5C88B;
+    --ivory: #F4EFE6;
+    --ivory-muted: #B6AFA3;
+    --jade-deep: #154D45;
+    --brown-earth: #785A3A;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #070B0E;
+    color: #F4EFE6;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-tabular {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes scanBeam {
+  0% {
+    transform: translateY(-10%);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.9;
+  }
+  85% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(110%);
+    opacity: 0;
+  }
+}
+
+.animate-palm-scan {
+  animation: scanBeam 2.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-astrolabe-slow {
+  animation: spinSlow 90s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-palm-scan,
+  .animate-astrolabe-slow {
+    animation: none;
+  }
+}
+
+/* Archival Print Styling for Thiên Thư PDF Export */
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #1C1917 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-book {
+    background: #FFFFFF !important;
+    color: #1C1917 !important;
+    border-color: #D6CEBE !important;
+  }
+  .print-book h1,
+  .print-book h2,
+  .print-book h3,
+  .print-book p,
+  .print-book span,
+  .print-book div {
+    color: #1C1917 !important;
+  }
+  .print-page-break {
+    page-break-before: always;
+  }
+}
